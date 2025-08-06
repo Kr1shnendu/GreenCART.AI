@@ -27,7 +27,26 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <header className="w-full px-6 py-4 border-b border-gray-200 dark:border-zinc-700 flex justify-between items-center bg-white dark:bg-zinc-900">
+          <h1 className="text-2xl font-bold text-green-600">
+            GreenCART<span className="text-gray-900 dark:text-white">.AI</span>
+          </h1>
+
+          <nav className="space-x-6 hidden sm:flex text-sm font-medium">
+            <a href="#" className="hover:text-green-600 transition">Home</a>
+            <a href="#" className="hover:text-green-600 transition">Products</a>
+            <a href="#" className="hover:text-green-600 transition">About</a>
+            <a href="#" className="hover:text-green-600 transition">Contact</a>
+          </nav>
+
+          <div className="text-sm bg-green-100 text-green-700 px-3 py-1 rounded-full font-medium">
+            🌿 42 Green Coins
+          </div>
+        </header>
+
+        <main className="min-h-screen bg-white dark:bg-zinc-900 text-gray-800 dark:text-white flex flex-col">
+          {children}
+        </main>
       </body>
     </html>
   );
